@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+venv/
+.env/
+
+# Large or accidental files
+*.nc
+*.zip
+*.tar
+*.gz
+xr
+
+# Keep showcase repo light
+raw/
+processed/
+interim/
